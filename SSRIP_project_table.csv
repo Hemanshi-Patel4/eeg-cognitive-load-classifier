@@ -1,0 +1,22 @@
+,,,
+Subject_ID,Task_State,Busiest_Sensor,Network_Density
+SUB-58 S-1,Resting State (Eyes Closed),POz (25 connections),0.226
+,Learning State (Math Task),POz (27 connections),0.243
+SUB-58 S-2,Resting State (Eyes Closed),POz(25 connections),0.223
+,Learning State (Math Task),POz(27 connections),0.242
+SUB-58 S-3,Resting State (Eyes Closed),Oz(26 connection),0.242
+,Learning State (Math Task),POz(22 connections),0.197
+SUB-57,Resting State (Eyes Closed),Oz(20 connections),0.218
+,Learning State (Math Task),Oz(21 connections),0.208
+SUB-59 S-1,Resting State (Eyes Closed),P5 (31 connections),0.246
+,Learning State (Math Task),P3 (28 connections),0.252
+SUB-59 S-2,Resting State (Eyes Closed),Oz (28 connections),0.253
+,Learning State (Math Task),POz (28 connections),0.27
+SUB-59 S-3,Resting State (Eyes Closed),PO7 (30 connections),0.302
+,Learning State (Math Task),PO7(29 connections),0.299
+SUB-60 S-1,Resting State (Eyes Closed),O2 (23 connections),0.224
+,Learning State (Math Task),PO3 (24 connections),0.245
+SUB-60 S-2,Resting State (Eyes Closed),Oz (20 connections),0.214
+,Learning State (Math Task),O1 (25 connections),0.248
+SUB-60 S-3,Resting State (Eyes Closed),POz (23 connections),0.202
+,Learning State (Math Task),POz (25 connections),0.233
